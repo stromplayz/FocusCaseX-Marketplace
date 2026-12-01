@@ -317,7 +317,7 @@
         }
         const pid = (item.meta && item.meta.pluginId) || item.id.replace(/^plugin:/, "");
         main += '<h2>View source</h2><a class="btn small" target="_blank" rel="noopener" ' +
-          'href="https://github.com/stromplayz/FocusCaseX/tree/main/plugins/' +
+          'href="https://github.com/stromplayz/FocusCaseX-Main-Web/tree/main/plugins/' +
           encodeURIComponent(pid) + '">' + FCX.icon("Github", 15) + "<span>View on GitHub</span></a>";
       }
 
@@ -329,7 +329,7 @@
       if (upd) factRows += factRow("Updated", upd);
       factRows += factRow("Install code", '<span style="font-family:var(--font-mono);letter-spacing:.08em;">' + FCX.esc(FCX.installCode(item.id)) + "</span>");
 
-      const shareUrl = "https://stromplayz.github.io/FocusCaseX/marketplace/item/?id=" +
+      const shareUrl = "https://stromplayz.github.io/FocusCaseX-Main-Web/marketplace/item/?id=" +
         encodeURIComponent(item.id);
       const embedBtn = item.kind === "capsule"
         ? '<div><button class="btn embed-cta" type="button" data-copy-embed="' +

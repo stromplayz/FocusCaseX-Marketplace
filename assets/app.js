@@ -795,7 +795,7 @@
     <a href="/updates/">Updates</a>
     <a href="/install/">Install guide</a>
     <a href="/api/">For developers</a>
-    <a href="https://github.com/stromplayz/FocusCaseX" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://github.com/stromplayz/FocusCaseX-Main-Web" target="_blank" rel="noopener">GitHub</a>
     <a href="${APP_LINK}" target="_blank" rel="noopener">FocusCaseX app</a>
   </div>
 </div></div>`;

@@ -3,8 +3,8 @@
   "updatedAt": "2026-11-26T18:15:00.000Z",
   "app": {
     "name": "FocusCaseXDroid",
-    "repo": "stromplayz/FocusCaseX",
-    "catalogUrl": "https://stromplayz.github.io/FocusCaseX/catalog.json"
+    "repo": "stromplayz/FocusCaseX-Main-Web",
+    "catalogUrl": "https://stromplayz.github.io/FocusCaseX-Main-Web/catalog.json"
   },
   "releases": [
     {
@@ -15,7 +15,7 @@
       "apk": "FocusCaseX-v2.9.0.apk",
       "notes": [
         "Admin OTP licence system — devices activate with an owner-issued FCX code, same device is remembered, the owner manages codes and devices",
-        "Own registry install: curl -fsSL stromplayz.github.io/FocusCaseX/install.sh | bash installs the fcx CLI (activate / status / update included)",
+        "Own registry install: curl -fsSL stromplayz.github.io/FocusCaseX-Main-Web/install.sh | bash installs the fcx CLI (activate / status / update included)",
         "Install page rebuilt — Terminal, Android, Desktop (coming soon) and iOS (coming soon)"
       ]
     },

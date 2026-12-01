@@ -433,7 +433,7 @@
   <div class="guide-sub">
     <h3>One command, then a fresh terminal</h3>
     <p>Open a terminal — Terminal on macOS or Linux, WSL or Git Bash on Windows — and paste the line below. It fetches the installer from the FocusCaseX registry and runs it. There is nothing else to click and no package manager to learn.</p>
-    <div class="code-row cli-cmd"><span class="code-token">curl -fsSL https://stromplayz.github.io/FocusCaseX/install.sh | bash</span><button class="chip" type="button" data-copy="curl -fsSL https://stromplayz.github.io/FocusCaseX/install.sh | bash" title="Copy command"><span data-icon="Copy" data-icon-size="13"></span><span>Copy command</span></button></div>
+    <div class="code-row cli-cmd"><span class="code-token">curl -fsSL https://stromplayz.github.io/FocusCaseX-Main-Web/install.sh | bash</span><button class="chip" type="button" data-copy="curl -fsSL https://stromplayz.github.io/FocusCaseX-Main-Web/install.sh | bash" title="Copy command"><span data-icon="Copy" data-icon-size="13"></span><span>Copy command</span></button></div>
     <p>When the installer finishes, open a fresh terminal window — a new one, not the same tab — so the newly installed <code>fcx</code> command is picked up, then check which build you are on:</p>
     <div class="term" data-title="fcx version">
       <div class="term-cmd">fcx version</div>
@@ -1069,7 +1069,7 @@ WARN  Nothing installed yet  (fcx marketplace)
             <p><code>fcx update</code> compares the build on this machine with the catalog the registry publishes. When a newer CLI has shipped it prints the one-line install command to copy and run; when this build is the current release it says so, as the demo shows. Network trouble is a warning here too, not a failure.</p>
             <div class="term" data-title="fcx update">
 <pre><code>FocusCaseX CLI update
-  https://stromplayz.github.io/FocusCaseX/catalog.json
+  https://stromplayz.github.io/FocusCaseX-Main-Web/catalog.json
 
   installed  focuscasex 3.1.0
   registry   focuscasex 3.1.0
@@ -1083,7 +1083,7 @@ OK    You're up to date — focuscasex 3.1.0 is the registry's current release.<
             <p><code>fcx sync</code> fetches a fresh copy of the marketplace catalog and saves it on this machine, then prints what it received: items, workbenches and snippets. Run it after setup, whenever the <a href="#cli-market" style="color:var(--blue);font-weight:500;">marketplace</a> has new items you want to see, or whenever the catalog list looks stale — the cached copy is also what keeps the CLI working while the network is down.</p>
             <div class="term" data-title="fcx sync">
 <pre><code>Syncing marketplace catalog
-  https://stromplayz.github.io/FocusCaseX/catalog.json
+  https://stromplayz.github.io/FocusCaseX-Main-Web/catalog.json
 
   saved        …/cache/catalog.json
   items        92
@@ -1678,7 +1678,7 @@ OK    main.js</div>
     <h3>Publish it</h3>
     <div class="cli-band">
       <ol class="steps">
-        <li>Add your entry to <code>catalog.json</code> in the public site repo (<a href="https://github.com/stromplayz/FocusCaseX" target="_blank" rel="noopener">stromplayz/FocusCaseX</a>) — in <code>items</code>, or in the top-level <code>snippets</code> array for a snippet.</li>
+        <li>Add your entry to <code>catalog.json</code> in the public site repo (<a href="https://github.com/stromplayz/FocusCaseX-Main-Web" target="_blank" rel="noopener">stromplayz/FocusCaseX-Main-Web</a>) — in <code>items</code>, or in the top-level <code>snippets</code> array for a snippet.</li>
         <li>Add the files the entry points at, at exactly those paths: <code>plugins/&lt;slug&gt;/</code>, <code>capsules/&lt;slug&gt;/</code>, <code>themes/&lt;slug&gt;.json</code>, <code>templates/&lt;slug&gt;.md</code> or <code>snippets/&lt;slug&gt;.css</code>.</li>
         <li>Open a pull request — or hand the entry and files to the FocusCaseX owner, and the review takes it from there. Review fills in the marketplace metadata and marks reviewed items.</li>
       </ol>

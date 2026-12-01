@@ -4,7 +4,7 @@
   "coreVersion": "2.2.4",
   "app": {
     "name": "FocusCaseX",
-    "repo": "stromplayz/FocusCaseX",
+    "repo": "stromplayz/FocusCaseX-Main-Web",
     "latestRelease": "2.5.0",
     "releases": [
       {

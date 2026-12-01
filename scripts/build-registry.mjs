@@ -77,7 +77,7 @@ const registry = {
   coreVersion: core?.version ?? "0.0.0",
   app: {
     name: "FocusCaseX",
-    repo: "stromplayz/FocusCaseX",
+    repo: "stromplayz/FocusCaseX-Main-Web",
     ...(releases
       ? {
           latestRelease: releases[0]?.version ?? null,

@@ -1,7 +1,7 @@
 {
   "marketplace": {
     "name": "FocusCaseX Marketplace",
-    "repo": "stromplayz/FocusCaseX",
+    "repo": "stromplayz/FocusCaseX-Main-Web",
     "schema": "fcx.market.catalog.v1"
   },
   "snippets": [
@@ -3426,8 +3426,8 @@
   ],
   "cli": {
     "repo": "https://github.com/stromplayz/FCX-NPM",
-    "install": "curl -fsSL https://stromplayz.github.io/FocusCaseX/install.sh | bash",
-    "registry": "https://stromplayz.github.io/FocusCaseX/install.sh",
+    "install": "curl -fsSL https://stromplayz.github.io/FocusCaseX-Main-Web/install.sh | bash",
+    "registry": "https://stromplayz.github.io/FocusCaseX-Main-Web/install.sh",
     "requires": "Node 18+",
     "version": "3.2.0",
     "flows": "GitHub-native: fcx login requests activation and waits for the owner drop; fcx admin is the owner console"
