@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
 
       - name: Clone upstream (public, no credentials)
-        run: git clone --depth 1 https://github.com/stromplayz/FocusCaseX.git /tmp/upstream
+        run: git clone --depth 1 https://github.com/stromplayz/FocusCaseX-Main-Web.git /tmp/upstream
 
       - name: Mirror contract tree
         run: |
